@@ -2,4 +2,4 @@
 
 SWE (GEP.com) and industrial computer science student at Warsaw University of Technology.
 I work primarily with backend systems.
-Private, non-corp repo.
+Private, non-corp profile.
